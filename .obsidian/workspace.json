@@ -1,0 +1,214 @@
+{
+  "main": {
+    "id": "9f3dffee33e1e304",
+    "type": "split",
+    "children": [
+      {
+        "id": "fff5fbb7c90d2330",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "9fcc5ec40da4eaed",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "Nova aba"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "a9277cacce08d2e3",
+    "type": "split",
+    "children": [
+      {
+        "id": "505c1e3121cfafda",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b863e02148dc752c",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorador de arquivos"
+            }
+          },
+          {
+            "id": "ad400f209d2545ff",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Procurar"
+            }
+          },
+          {
+            "id": "75bd7e5c1eaf8395",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Marcadores"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "029e4871aa47dfce",
+    "type": "split",
+    "children": [
+      {
+        "id": "13c60f7d42f5315f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "df53e67b38907373",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Aula 1.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Links inversos para Aula 1"
+            }
+          },
+          {
+            "id": "2110f15764f083da",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Aula 1.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Links de saída para Aula 1"
+            }
+          },
+          {
+            "id": "20190dadf229e9b9",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "09a31421d45b4e35",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Todas as propriedades"
+            }
+          },
+          {
+            "id": "cc268fa41a4314ae",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Aula 1.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Sumário de Aula 1"
+            }
+          },
+          {
+            "id": "7acc88f8f16a93c9",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
+          }
+        ],
+        "currentTab": 5
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Abrir a troca rápida": false,
+      "graph:Abrir visualização em gráfico": false,
+      "canvas:Criar novo canvas": false,
+      "daily-notes:Abrir a nota de hoje": false,
+      "templates:Inserir modelo": false,
+      "command-palette:Abrir paleta de comandos": false,
+      "bases:Criar nova base": false,
+      "flowershow:Publish with Flowershow": false,
+      "obsidian-git:Open Git source control": false
+    }
+  },
+  "active": "b863e02148dc752c",
+  "lastOpenFiles": [
+    "AL",
+    "Espaço Vetorial/Aula 1.md",
+    "Informações Gerais/Início.md",
+    "Teste/teste1.md",
+    "_toc.md",
+    "Transformações/teste.md",
+    "Teste",
+    "Sumario.md",
+    "Transformações",
+    "Espaço Vetorial/Aula 2.md",
+    "Espaço Vetorial/Aula 3.md",
+    "Espaço Vetorial",
+    "Informações Gerais",
+    "aula+1.md",
+    "aula_1.md",
+    "aula.md",
+    "aula1.md"
+  ]
+}
